@@ -106,6 +106,13 @@ public final class DeviceMotionModule: Module {
           "gamma": attitude.roll,
           "timestamp": data.timestamp
         ],
+        "rotationQuaternion": [
+          "w": attitude.quaternion.w,
+          "x": attitude.quaternion.x,
+          "y": attitude.quaternion.y,
+          "z": attitude.quaternion.z,
+          "timestamp": data.timestamp
+        ],
         "rotationRate": [
           "alpha": radiansToDegrees(rotationRate.z),
           "beta": radiansToDegrees(rotationRate.y),

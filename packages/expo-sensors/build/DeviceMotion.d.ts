@@ -28,6 +28,16 @@ export type DeviceMotionMeasurement = {
         timestamp: number;
     };
     /**
+     * Device's orientation in space as a quaternion.
+     */
+    rotationQuaternion: {
+        w: number;
+        x: number;
+        y: number;
+        z: number;
+        timestamp: number;
+    };
+    /**
      * Device's rate of rotation in space expressed in degrees per second (deg/s).
      */
     rotationRate: null | {
